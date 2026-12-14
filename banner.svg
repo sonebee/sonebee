@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 300" width="1120" height="300" role="img" aria-labelledby="title desc">
+<title id="title">Sone — Indie developer from Vietnam</title>
+<desc id="desc">An arcade claw picks up a pink glazed donut against a deep violet sky.</desc>
+<defs>
+  <linearGradient id="night" x2="1" y2=".35">
+    <stop stop-color="#15162d"/><stop offset="1" stop-color="#332957"/>
+  </linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#bdb0ff" opacity=".22"/></pattern>
+  <path id="spark" d="M0 -16Q1 -1 14 0Q1 2 0 16Q-2 1 -14 0Q-1 -2 0 -16"/>
+  <clipPath id="frame"><rect width="1120" height="300" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1120" height="300" fill="url(#night)"/>
+  <rect x="520" width="600" height="300" fill="url(#grid)"/>
+  <g fill="none" stroke="#b9aafa" stroke-opacity=".15">
+    <circle cx="852" cy="178" r="144"/><circle cx="852" cy="178" r="192"/><circle cx="852" cy="178" r="245"/>
+  </g>
+  <g font-family="Consolas,monospace" font-weight="bold" font-size="18" letter-spacing="3" fill="#c2b7ff">
+    <text x="69" y="61">@SONEBEE</text>
+  </g>
+  <g fill="none" stroke="#fffaf2" stroke-width="24" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M156 113C131 87 78 94 80 122C82 151 158 137 158 170C158 202 99 207 75 181"/>
+    <circle cx="221" cy="161" r="35"/>
+    <path d="M285 195V128M285 160C285 119 350 112 350 157V195"/>
+    <path d="M443 184C422 207 379 197 379 162C379 118 444 112 445 159H382" stroke-width="21"/>
+  </g>
+  <circle cx="483" cy="191" r="14" fill="#ffca65"/>
+  <text x="68" y="256" font-family="Segoe UI,Arial,sans-serif" fill="#e3defb" font-size="28" font-weight="500">Indie developer from Vietnam</text>
+  <g fill="#ffd67e"><use href="#spark" x="656" y="95"/><use href="#spark" x="1029" y="226"/></g>
+  <g fill="#ece5ff"><use href="#spark" transform="translate(724 243) scale(.62)"/><use href="#spark" transform="translate(977 74) scale(.7)"/><use href="#spark" transform="translate(548 152) scale(.55)"/></g>
+  <g stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path d="M852 -15V68M826 66L753 124V186L785 213M878 66L951 124V186L919 213" stroke="#13152b" stroke-width="25"/>
+    <path d="M852 -15V68M826 66L753 124V186L785 213M878 66L951 124V186L919 213" stroke="#ae9afa" stroke-width="14"/>
+    <path d="M826 63L750 122M878 63L954 122" stroke="#e7e0ff" stroke-width="5"/>
+    <rect x="810" y="33" width="84" height="50" rx="18" fill="#bcaafa" stroke="#171631" stroke-width="6"/>
+    <path d="M826 46H877" stroke="#f6edff" stroke-width="5"/>
+    <circle cx="852" cy="62" r="8" fill="#ffcf6a" stroke="#282243" stroke-width="4"/>
+    <g transform="translate(852 179) rotate(-14)">
+      <circle cy="10" r="52" stroke="#1c1531" stroke-width="65"/>
+      <circle cy="10" r="52" stroke="#e89a51" stroke-width="55"/>
+      <circle r="52" stroke="#ffba72" stroke-width="57"/>
+      <circle cy="-4" r="52" stroke="#e75a87" stroke-width="51"/>
+      <circle cy="-8" r="52" stroke="#ff93ba" stroke-width="49"/>
+      <path d="M-64 -20Q-58 -54 -20 -68" stroke="#ffc8d9" stroke-width="7"/>
+      <g stroke-width="7">
+        <path d="M-52 -8l8 7M-7 -60l10 -2M26 38l9 -6" stroke="#fff4c7"/>
+        <path d="M-34 -44l-1 -10M43 -20l12 3M-36 27l1 11" stroke="#7160bd"/>
+        <path d="M31 -52l7 9M-13 40l8 8M54 6l5 8" stroke="#a1ffe0"/>
+        <path d="M-55 15l-7 5M14 -45l5 -10M10 51l-1 10" stroke="#ffdf67"/>
+      </g>
+    </g>
+  </g>
+</g>
+</svg>
